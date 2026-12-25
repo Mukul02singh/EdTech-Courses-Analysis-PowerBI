@@ -35,21 +35,22 @@ An interactive Power BI dashboard analysing online courses by category, sub-cate
 
 | File | Description |
 |---|---|
-| `EdTech_Dashboard.pbix` | Power BI report file |
+| `ed_education.pbix` | Power BI report file |
 | `dashboard-screenshot.png` | Dashboard preview image |
-| `EdTech_Report.pdf` | Exported dashboard report |
-| `data/` | Dataset used for the analysis |
+| `ed_education_analysis.pdf` | Exported dashboard report |
+| `Online_Courses_dataset.csv` | Dataset used for the analysis |
+| `Project Problem Statement.pdf` | Business questions for the project |
 | `README.md` | This file |
 
 ## How to Use
 
-1. Download `EdTech_Dashboard.pbix` and open it in Power BI Desktop.
+1. Download `ed_education.pbix` and open it in Power BI Desktop.
 2. Use the **Category** and **Sub-Category** slicers to filter the dashboard.
 3. Hover over any visual to see exact values.
 
 ## Data Source
 
-Dataset source: _[add the source name/link here, for example Kaggle]_
+Dataset source: Kaggle (online courses dataset, used for learning and portfolio purposes).
 
 ## Author
 
